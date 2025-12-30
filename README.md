@@ -4,6 +4,7 @@ A **one-shot Bash setup script** to set up a **professional pentesting terminal 
 
 This repository installs and configures a **fast, reproducible, and SSH-safe workflow** used by penetration testers, red teamers, and CTF players.
 
+<img width="1529" height="709" alt="image" src="https://github.com/user-attachments/assets/8d3c8507-c18a-471a-a58d-a8019ace23c9" />
 ---
 
 ## What This Script Sets Up
