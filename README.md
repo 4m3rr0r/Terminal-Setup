@@ -52,15 +52,15 @@ Alacritty
 ###  Clone the repository
 
 ```bash
-git https://github.com/4m3rr0r/Pentesting-Terminal-Setup.git
+git clone https://github.com/4m3rr0r/Pentesting-Terminal-Setup.git
 cd Pentesting-Terminal-Setup
 ```
 
 ### Run the setup script
 
 ```bash
-chmod +x setup.sh
-./setup.sh
+chmod +x install.sh
+./install.sh
 ```
 
 ### Reboot (important)
